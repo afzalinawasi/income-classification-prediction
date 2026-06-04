@@ -1,9 +1,23 @@
 # Income classification using machine learning
 
+## Project overview
+
 This project predicts whether a person’s income is likely to be **<=50K** or **>50K** using demographic, education, work, social, and financial attributes.
 The project was built as an end-to-end supervised machine learning classification project using the **Income Classification dataset from Kaggle**.
 
-**Final selected model:** XGBoost Classifier
+After comparing multiple supervised classification models, checking overfitting, applying tuning, and validating shortlisted models with cross-validation, the **XGBoost Classifier** was selected as the final model.
+
+The final model achieved the following performance:
+
+| Metric | Value |
+|---|---:|
+| Test accuracy | 83.87% |
+| Precision for >50K class | 61.46% |
+| Recall for >50K class | 88.58% |
+| F1-score for >50K class | 72.57% |
+| Mean CV F1-score | 71.05% |
+
+XGBoost was selected because it provided the best balance between test accuracy, recall, F1-score, cross-validation performance, and generalization stability.
 
 ---
 
