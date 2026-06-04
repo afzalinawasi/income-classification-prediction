@@ -294,7 +294,7 @@ The app also shows:
 - Probability of >50K
 - Prediction insights
 
-View the app here: Link 
+View the streamlit app here: [Link ](https://income-classification-prediction.streamlit.app/)
 
 ---
 ## Tech stack
