@@ -79,10 +79,13 @@ The dataset contains individual-level attributes such as:
 - Income category
 
 The target variable is imbalanced.
-| Income class |  Count | Percentage |
-| ------------ | -----: | ---------: |
-| <=50K        | 24,720 |     75.92% |
-| >50K         |  7,841 |     24.08% |
+
+### Raw target distribution
+
+| Income class | Count | Percentage |
+|---|---:|---:|
+| <=50K | 24,720 | 75.92% |
+| >50K | 7,841 | 24.08% |
 
 Because of this imbalance, model evaluation does not rely only on accuracy. Precision, recall, F1-score, confusion matrix, and cross-validation are also used.
 
@@ -106,6 +109,12 @@ After basic cleaning, the dataset contains:
 | Rows    | 32,537 |
 | Columns |     15 |
 
+After removing duplicate records, the cleaned dataset used for modeling contains:
+
+| Income class | Count | Percentage |
+|---|---:|---:|
+| <=50K | 24,698 | 75.91% |
+| >50K | 7,839 | 24.09% |
 
 ---
 ## Exploratory data analysis summary
